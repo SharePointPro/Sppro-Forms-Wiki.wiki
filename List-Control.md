@@ -49,6 +49,19 @@ If we need a more complex caml query, we can set the preRender property camlQuer
 **Example**   
 `sppro.preRenderControl("ControlName", "camlQuery", <Eq><FieldRef Name="my_x0020_field"><Value Type="Number">${a.value}</Value></FieldRef</Eq>)`
 
+## Update fields on add/edit form with javascript
+If you need to update the add/edit form pragmatically you can use :
+
+//Wait until controls are loaded 
+`sppro.onReady(() => {`
+
+  `sppro.controls["controlName"].addEdit_fields = () => {`
+    `return `{"Title":"title","internal_x0020_Name":"any value"}`;`
+  `};`
+
+`});`
+
+
 ## Details
 |  Details|    |
 |---|---|
