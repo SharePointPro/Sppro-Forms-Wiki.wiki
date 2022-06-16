@@ -50,7 +50,7 @@ If we need a more complex caml query, we can set the preRender property camlQuer
 `sppro.preRenderControl("ControlName", "camlQuery", <Eq><FieldRef Name="my_x0020_field"><Value Type="Number">${a.value}</Value></FieldRef</Eq>)`
 
 ## Update fields on add/edit form with JavaScript
-If you need to update the add/edit form pragmatically you can use :
+If you need to update the add/edit form programmatically you can use :
 
 //Wait until controls are loaded  
 `sppro.onReady(() => {`  
@@ -60,6 +60,22 @@ If you need to update the add/edit form pragmatically you can use :
   `};`
 
 `});`
+
+##Update List items before save
+You can update the added/edited list items from the List control after the parent list has saved and before the list item itself saves using the _beforeSave_ method.
+
+`sppro.onReady(() => {`   
+  `//ItemId is the ID of the parent item    `
+  `//List Item is from the list control   ` 
+    
+ `sppro.controls["controlName"].beforeSave = (itemId, listItem) => {`   
+      `listItem["Title"] = 'Objective: ${itemId}';`   
+      `listItem["Source_x0020_Item"] = {`   
+            `Description: 'Objective: OB${itemId}',`   
+            `Url: '/sites/home/Lists/Objective%20form/editform.aspx?id=${itemId}',`   
+            `};`   
+       `};`  
+`});`   
 
 
 ## Details
