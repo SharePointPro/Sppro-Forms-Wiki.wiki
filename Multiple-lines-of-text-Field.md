@@ -19,7 +19,7 @@ If a control is setup with Rich text enabled then a Rich text WYSIWYG control is
 |   **Jodit Object**   | `sppro.fieldControls[column]` |  
 
 ## Custom Jodit Constructor
-You can enter a custom Jodit Constructor by entering in JSON into the joditConfig of the element. example:
+You can enter a custom Jodit Constructor by entering in JSON into the customConstructor of the element. example:
 
-`<textarea joditConfig="{beautifyHTML: false, width: "100%", enter: "br", enterBlock: "div", tabIndex: tabIndex };"`
+`<textarea customConstructor="{beautifyHTML: false, width: "100%", enter: "br", enterBlock: "div", tabIndex: tabIndex };"`
  `></textarea>`
