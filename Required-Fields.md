@@ -1,6 +1,6 @@
 # Required Fields
 
-To make a field required declaratively add data-sp-required="true" to the element which has data-sp-name= declared.  
+To make a field required declaratively add _data-sp-required_ to the element which has data-sp-name= declared.  
 *Example*:  
    
 `  <select`  
@@ -10,7 +10,7 @@ To make a field required declaratively add data-sp-required="true" to the elemen
           `data-sp-name="Client"`  
           `data-sp-type="Lookup"`  
           `class="form-control"`  
-          `data-sp-required="true"`  
+          `data-sp-required`  
         `></select>`   
 
 Optionally to make a field required add the internal name to sppro.requiredFields
