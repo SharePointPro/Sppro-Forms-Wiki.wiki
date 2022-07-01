@@ -82,7 +82,8 @@ You can update the added/edited list items from the List control after the paren
 |  Details|    |
 |---|---|
 |   **Underlying Library**  | Tabulator http://tabulator.info/     |
-|   **Tabulator Object**   | `sppro.controls[controlName].$element` |  
+|   **Tabulator Object**   | `sppro.controls[controlName].tabulator` |
+|  **HTML Element** | `sppro.controls[controlName].$element` |  
 
 ## Methods
 |  Methods|    |
