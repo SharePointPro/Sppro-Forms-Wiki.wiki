@@ -19,5 +19,4 @@ Options:
 
 |data-freetext|true/false| Allow free text - Saving must be handled manually before item save|
 |---|---|---|
-|data-sp-include|""|Include extra fields in the lookup call, to prevent making multiple calls|
-|---|---|---|
+|data-sp-include|comma seperated list|Include extra fields in the lookup call, to prevent making multiple calls|
