@@ -8,6 +8,7 @@
             data-sppro-object
             data-sp-name="Client"
             data-sp-type="Lookup"
+            data-sp-include="fields,toInclude"   //optional
             class="form-control"
           >
             <option></option>
@@ -17,4 +18,5 @@
 Options:
 
 |data-freetext|true/false| Allow free text - Saving must be handled manually before item save|
+}data-sp-include|""|Include extra fields in the lookup call, to prevent making multiple calls|
 |---|---|---|
